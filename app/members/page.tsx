@@ -95,7 +95,7 @@ export default function MembersPage() {
                   return (
                     <tr
                       key={member.id}
-                      className={`border-b hover:bg-gray-50 ${index % 2 === 0 ? "bg-white" : "bg-gray-25"}`}
+                      className={`border-b hover:bg-gray-50 ${index % 2 === 0 ? "bg-white" : "bg-gray-50"}`}
                     >
                       <td className="p-3 border-r">
                         <Image
